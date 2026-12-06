@@ -83,23 +83,15 @@ setup(
     name="apf",
     version='24.3.507',
     description=(
-        "Admissibility Physics Framework: a machine-verifiable theorem bank "
-        "deriving the Standard Model and cosmological structure from finite "
-        "enforcement (PLEC). 3675 bank-registered checks, zero free dimensionless parameters (one dimensional anchor)."
+        "Python research code and executable checks for Admissibility Physics."
     ),
     long_description=(
-        "APF is a framework that takes finite enforcement seriously as a "
-        "physical quantity. The Principle of Least Enforcement Cost (PLEC) "
-        "and its four constitutive features (A1, MD, A2, BW) generate the "
-        "Standard Model gauge group, fermion content, and cosmological "
-        "capacity partition with zero free dimensionless parameters (one dimensional anchor). Every claim traces "
-        "to a named check function in the apf/ package. See README.md for "
-        "orientation and verify_all.py for the full verification suite."
+        "Research code for the Admissibility Physics corpus. See https://admissibilityphysics.com/start-here.html for published editions, assumptions, and evidence scope."
     ),
     long_description_content_type="text/markdown",
     author="E. S. Brooke",
     author_email="brooke.ethan@gmail.com",
-    url="https://github.com/Ethan-Brooke/APF-Engine-Repo",
+    url="https://github.com/Ethan-Brooke/APF-Engine",
     license="MIT",
     packages=find_packages(),
     python_requires=">=3.8",
