@@ -4,6 +4,10 @@ Python research code, numerical examples, and executable checks associated with 
 
 **Read the research:** [Reading guide](https://admissibilityphysics.com/start-here.html) · [Published papers and supplements](https://admissibilityphysics.com/reading-room.html) · [Topic routes](https://admissibilityphysics.com/topics.html)
 
+## Looking for the Lean proofs?
+
+This repository contains the Python computations. For the formal reconstruction, start with [The Quantum Chain V1.9](https://github.com/Ethan-Brooke/The-Quantum-Chain), [try the record experiment](https://admissibilityphysics.com/#record-test) or [read the proof and its limits](https://admissibilityphysics.com/quantum-chain/#proof). In one specified system drawn in Spencer-Brown’s calculus, Lean verifies a trace rule for shares of recording cost. Interpreting those shares as probabilities remains open.
+
 ## Interpreting results
 
 A passing Python check reports the outcome of its implemented calculation or test. Its meaning depends on the supplied inputs, assumptions, and the result it checks. It does not, by itself, establish a physical premise or turn a conditional argument into an unconditional derivation.
